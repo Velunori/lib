@@ -73,6 +73,7 @@ This is a locally prepared repository. It has not been committed, pushed, deploy
 | weather | Cities and forecast |
 | update | Omarchy update presentation |
 | lockscreen | Serene presentation using Omarchy's lock/PAM service |
+| [plugins](https://github.com/Velunori/plugins) | Manage suite modules, installed plugins and the Omarchy Marketplace |
 | lieferando | Order status and tracking |
 | theme | Standalone palette and wallpaper; no QML library dependency |
 
